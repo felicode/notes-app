@@ -1,10 +1,8 @@
 GET http://localhost:8080/notes
-Content-Type: application/json
 
-{
-    "title": "my note",
-    "body": "hello"
-}
+###
+
+GET http://localhost:8080/notes/1
 
 ###
 
@@ -12,15 +10,20 @@ POST http://localhost:8080/notes
 Content-Type: application/json
 
 {
-    "title":"My first note",
-    "body":"Hello world"
+    "title": "My first note",
+    "body": "Hello world"
 }
 
 ###
 
 PUT http://localhost:8080/notes/1
 Content-Type: application/json
+
 {
     "title": "Updated title",
     "body": "Updated body"
 }
+
+###
+
+DELETE http://localhost:8080/notes/1
